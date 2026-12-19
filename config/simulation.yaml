@@ -1,0 +1,43 @@
+# DriveMind Simulation Configuration (Phase 1 baseline)
+simulation:
+  num_scenarios: 1
+  start_seed: 42
+  map: "SS"              # Simple 2-segment straight road for lightweight testing
+  traffic_density: 0.1   # Low traffic density for 8 GB RAM / integrated graphics
+  use_render: false      # Overridden to true with --render flag for 3D window
+  window_size: [960, 540]
+  decision_repeat: 5
+  horizon: 200
+  physics_world_step_size: 0.02
+  show_interface: true
+  show_logo: false
+  show_fps: true
+
+phase1_test:
+  num_steps: 20
+  throttle: 0.3
+  steering: 0.0
+
+control:
+  target_speed_mps: 14.0
+  max_speed_mps: 18.0
+  kp_heading: 1.5
+  kp_lateral: 0.18
+  kp_speed: 0.25
+  follow_dist_m: 30.0
+  min_safe_headway_m: 15.0
+  lane_change_min_front_gap_m: 18.0
+  lane_change_min_rear_gap_m: 15.0
+  lane_change_cooldown_steps: 15
+  overtake_trigger_dist_m: 28.0
+  overtake_min_speed_advantage_mps: 1.5
+  overtake_return_rear_gap_m: 18.0
+
+safety:
+  emergency_brake_dist_m: 12.0
+  caution_dist_m: 22.0
+  min_ttc_seconds: 2.0
+  obstacle_stop_dist_m: 14.0
+  obstacle_evade_dist_m: 24.0
+  unsafe_lane_front_gap_m: 16.0
+  unsafe_lane_rear_gap_m: 14.0

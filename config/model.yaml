@@ -1,0 +1,9 @@
+# DriveMind ANN / MLP Model Configuration (Phase 3)
+model:
+  name: "ann_v1_weighted"
+  architecture: "MLP"
+  input_size: 15
+  hidden_sizes: [64, 32]
+  dropout: 0.15
+  num_classes: 3
+  checkpoint_dir: "models/checkpoints"

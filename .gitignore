@@ -1,0 +1,42 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Raw and large processed datasets (keep READMEs)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Model checkpoints (track structure, not large weights)
+models/checkpoints/*.pt
+models/checkpoints/*.pth
+models/checkpoints/*.joblib
+
+# Outputs
+outputs/logs/*
+outputs/graphs/*
+outputs/recordings/*
+
+# Build / executables
+*.exe
+build/
+dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

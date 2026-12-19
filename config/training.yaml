@@ -1,0 +1,15 @@
+# DriveMind ANN Training Configuration (Phase 3)
+training:
+  data_dir: "data/processed"
+  epochs: 40
+  batch_size: 256
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  random_seed: 42
+  early_stopping_patience: 8
+  use_class_weights: true
+  # Square-root inverse frequency weighting balances rare lane changes
+  # (0.91% left, 0.42% right) without collapsing KEEP_LANE precision.
+  class_weight_power: 0.5
+  output_graphs_dir: "outputs/graphs"
+  output_logs_dir: "outputs/logs"
